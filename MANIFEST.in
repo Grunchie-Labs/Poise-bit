@@ -1,0 +1,20 @@
+include README.md
+include LICENSE
+include CHANGELOG.md
+include CONTRIBUTING.md
+include CODE_OF_CONDUCT.md
+include SECURITY.md
+
+recursive-include pbit *.py
+recursive-include tests *.py
+recursive-include examples *.py
+recursive-include assets *.svg
+recursive-include docs *.md *.rst
+
+exclude .gitignore
+exclude *.pyc
+exclude __pycache__
+global-exclude *.pyc
+global-exclude __pycache__
+global-exclude .DS_Store
+global-exclude Thumbs.db
