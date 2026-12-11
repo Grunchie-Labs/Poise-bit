@@ -1,4 +1,4 @@
-"""Optional PyTorch integration (requires ``pbit[torch]``)."""
+"""Optional PyTorch integration (requires ``poise-bit[torch]``)."""
 
 from pbit.torch.optimizer import PBitTorchOptimizer
 

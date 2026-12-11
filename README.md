@@ -1,7 +1,7 @@
 # Pbit
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.4.0-blue.svg" alt="version">
+  <a href="https://pypi.org/project/poise-bit/"><img src="https://img.shields.io/pypi/v/poise-bit.svg" alt="PyPI version"></a>
   <img src="https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-green.svg" alt="python">
   <img src="https://img.shields.io/badge/license-Apache--2.0-orange.svg" alt="license">
   <img src="https://img.shields.io/badge/status-beta-success.svg" alt="status">
@@ -23,7 +23,7 @@
 ---
 
 <div align="center">
-  <img src="assets/hero.svg" alt="P-bit optimization hero banner" width="100%" style="max-width: 800px;">
+  <img src="https://raw.githubusercontent.com/Grunchie-Labs/Poise-bit/main/assets/hero.svg" alt="P-bit optimization hero banner" width="100%" style="max-width: 800px;">
 </div>
 
 ---
@@ -31,12 +31,13 @@
 ## Installation
 
 ```bash
-pip install pbit            # NumPy core
-pip install "pbit[bench]"   # + matplotlib / pandas / tqdm for report helpers
-pip install "pbit[torch]"   # + PyTorch optimizer wrapper
+pip install poise-bit            # NumPy core
+pip install "poise-bit[bench]"   # + matplotlib / pandas / tqdm for report helpers
+pip install "poise-bit[torch]"   # + PyTorch optimizer wrapper
 ```
 
-Requires **Python >= 3.11**. Runtime dependency: `numpy`.
+Requires **Python >= 3.11**. Runtime dependency: `numpy`. The distribution is
+published as `poise-bit` on PyPI; the import name is `pbit`.
 
 ---
 
@@ -77,7 +78,7 @@ report.to_json("out/results.json")
 Optional PyTorch optimizer:
 
 ```bash
-pip install "pbit[torch]"
+pip install "poise-bit[torch]"
 ```
 
 ```python
@@ -94,7 +95,7 @@ Benchmark tables previously published here were withdrawn: they reported bare
 means with no uncertainty, and ask/tell optimizers had received twice the
 objective-evaluation budget of every other method.
 
-The benchmark results now live in [`research/CLAIMS.md`](research/CLAIMS.md).
+The benchmark results now live in [`research/CLAIMS.md`](https://github.com/Grunchie-Labs/Poise-bit/blob/main/research/CLAIMS.md).
 Every optimizer is tuned on a published grid on clean cells, evaluated on
 held-out seeds, replicated at three master seeds, and compared in pairs on
 shared random streams with bootstrap confidence intervals and multiplicity
@@ -109,7 +110,7 @@ python research/experiments/robustness.py
 Currently registered: 8 claims across 17 comparisons, replicated on three
 landscapes and on MNIST. Seed-stable findings: PBit shrugs off corruption
 noise where Adam degrades heavily; Adam dominates on smooth valleys and on
-MNIST. See [`research/README.md`](research/README.md) for the full study.
+MNIST. See [`research/README.md`](https://github.com/Grunchie-Labs/Poise-bit/blob/main/research/README.md) for the full study.
 
 ---
 
@@ -124,7 +125,7 @@ with quantized/noisy gradients, while still behaving like gradient descent as
 it cools.
 
 <div align="center">
-  <img src="assets/update-rule.svg" alt="P-bit update rule formulas" width="100%" style="max-width: 700px;">
+  <img src="https://raw.githubusercontent.com/Grunchie-Labs/Poise-bit/main/assets/update-rule.svg" alt="P-bit update rule formulas" width="100%" style="max-width: 700px;">
 </div>
 
 ### Key properties
@@ -364,8 +365,8 @@ Contributions are welcome. Please:
 ### Development Setup
 
 ```bash
-git clone https://github.com/grunchielabs/pbit.git
-cd pbit
+git clone https://github.com/Grunchie-Labs/Poise-bit.git
+cd Poise-bit
 pip install -e ".[dev]"
 pytest tests/ -v
 ruff check pbit tests
@@ -377,10 +378,10 @@ ruff check pbit tests
 
 Apache-2.0 - the explicit patent grant is intentional for hardware-adjacent work.
 
-See [LICENSE](LICENSE) for details.
+See [LICENSE](https://github.com/Grunchie-Labs/Poise-bit/blob/main/LICENSE) for details.
 
 ---
 
 <div align="center">
-  <img src="assets/footer.svg" alt="Footer" width="100%" style="max-width: 600px;">
+  <img src="https://raw.githubusercontent.com/Grunchie-Labs/Poise-bit/main/assets/footer.svg" alt="Footer" width="100%" style="max-width: 600px;">
 </div>

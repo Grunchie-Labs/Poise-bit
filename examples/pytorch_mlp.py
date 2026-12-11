@@ -1,6 +1,6 @@
 """pytorch_mlp.py - train a tiny MLP with the optional PBit torch optimizer.
 
-Requires torch: ``pip install "pbit[torch]"``.
+Requires torch: ``pip install "poise-bit[torch]"``.
 
 Trains a small binary classifier on synthetic data using PBitTorchOptimizer.
 This is a demo of the integration, not a claim about LLM-scale training.

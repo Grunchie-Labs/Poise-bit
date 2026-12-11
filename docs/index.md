@@ -24,9 +24,9 @@ Pbit is a NumPy-first library for probabilistic p-bit optimization. It provides:
 ## Installation
 
 ```bash
-pip install pbit            # NumPy core
-pip install "pbit[bench]"   # + matplotlib / pandas / tqdm
-pip install "pbit[torch]"   # + PyTorch optimizer wrapper
+pip install poise-bit            # NumPy core
+pip install "poise-bit[bench]"   # + matplotlib / pandas / tqdm
+pip install "poise-bit[torch]"   # + PyTorch optimizer wrapper
 ```
 
 ## Quick Start

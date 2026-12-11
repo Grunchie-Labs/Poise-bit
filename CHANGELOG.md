@@ -5,6 +5,40 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.5.0] - 2026-12-11
+
+### Added
+
+- `Sphere` benchmark function: convex quadratic whose gradients stay below the
+  runner's clip bound, so quantization experiments are not confounded by clipping
+- `Comparison.p_value_raw` and `Comparison.p_value_holm` carry both the
+  uncorrected and Holm-adjusted p-values on the same object
+- `Comparison.p_effective` and `Comparison.significant_after_correction` expose
+  the value verdicts should be read from
+- `research/` layer: objective, method, claims and the experiment scripts behind them
+- `results/` recorded artifacts that the research prose cites
+- Documentation site config (`docs/`, `.readthedocs.yml`)
+
+### Changed
+
+- Benchmark tables in the README were withdrawn and replaced with a pointer to
+  `research/CLAIMS.md`; the old tables reported bare means without uncertainty
+  and gave ask/tell optimizers twice the evaluation budget
+- Distribution renamed to `poise-bit` on PyPI (the `pbit` name is owned by an
+  unrelated project); the import name remains `pbit`
+- Project URLs point at the real repository instead of placeholder domains
+- README assets and cross-document links use absolute URLs so they render on PyPI
+
+### Fixed
+
+- `test_holm_can_withdraw_a_raw_significant_result` used a two-comparison
+  family, where Holm's multiplier for the largest raw p is 1, so no verdict
+  could ever be withdrawn; it now builds the multi-comparison family the
+  test describes
+- `test_sign_flip_treats_exact_zero_differences_as_no_effect` used a relative
+  shift of `1e-16`, which rounds to exactly zero in float64 and left no residue
+  to test
+
 ## [0.4.0] - 2026-12-10
 
 ### Added

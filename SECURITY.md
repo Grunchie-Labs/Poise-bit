@@ -4,15 +4,16 @@
 
 | Version | Supported |
 |---------|-----------|
-| 0.4.x   | Yes       |
-| < 0.4   | No        |
+| 0.5.x   | Yes       |
+| < 0.5   | No        |
 
 ## Reporting a Vulnerability
 
 If you discover a security vulnerability in Pbit, please report it responsibly:
 
 1. **Do not** open a public issue
-2. Email security@grunchielabs.example.invalid with:
+2. Open a private security advisory at
+   https://github.com/Grunchie-Labs/Poise-bit/security/advisories/new with:
    - Description of the vulnerability
    - Steps to reproduce
    - Potential impact

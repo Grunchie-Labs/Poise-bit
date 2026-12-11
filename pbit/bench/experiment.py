@@ -34,8 +34,26 @@ DEFAULT_CLIP = 5.0
 try:
     from tqdm import tqdm as _tqdm
 except ImportError:  # pragma: no cover - tqdm is optional
-    def _tqdm(iterable, **kwargs):
-        return iterable
+    class _tqdm:  # noqa: N801 - mirrors tqdm's lowercase name
+        """Stand-in progress bar used when tqdm is not installed."""
+
+        def __init__(self, iterable=None, **kwargs):
+            self.iterable = iterable
+
+        def __iter__(self):
+            return iter(self.iterable if self.iterable is not None else ())
+
+        def update(self, n: int = 1) -> None:
+            return None
+
+        def close(self) -> None:
+            return None
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *exc):
+            return False
 
 
 @dataclass

@@ -17,8 +17,8 @@ This project follows the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.
 
 ```bash
 # Clone the repository
-git clone https://github.com/grunchielabs/pbit.git
-cd pbit
+git clone https://github.com/Grunchie-Labs/Poise-bit.git
+cd Poise-bit
 
 # Create a virtual environment
 python -m venv .venv
@@ -61,7 +61,7 @@ pbit/
 
 ### 1. Find an Issue
 
-- Check the [issue tracker](https://github.com/grunchielabs/pbit/issues) for open issues
+- Check the [issue tracker](https://github.com/Grunchie-Labs/Poise-bit/issues) for open issues
 - Look for issues labeled `good first issue` or `help wanted`
 - Comment on the issue to let maintainers know you're working on it
 

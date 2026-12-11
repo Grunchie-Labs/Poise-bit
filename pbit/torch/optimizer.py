@@ -1,6 +1,6 @@
 """Optional PyTorch optimizers.
 
-Importing ``pbit.torch`` requires ``torch`` to be installed (``pip install "pbit[torch]"``).
+Importing ``pbit.torch`` requires ``torch`` to be installed (``pip install "poise-bit[torch]"``).
 torch is NOT a runtime dependency of the core package; it is optional and imported
 lazily here.
 """
@@ -15,7 +15,7 @@ try:  # pragma: no cover - depends on optional torch
     from torch.optim import Optimizer
 except ImportError as _e:  # pragma: no cover
     raise ImportError(
-        "pbit.torch requires torch. Install with: pip install 'pbit[torch]'"
+        "pbit.torch requires torch. Install with: pip install 'poise-bit[torch]'"
     ) from _e
 
 

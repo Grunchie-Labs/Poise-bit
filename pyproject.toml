@@ -3,14 +3,15 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "pbit"
+name = "poise-bit"
 version = "0.5.0"
 description = "Probabilistic p-bit optimization, low-precision gradient robustness, and reproducible optimizer benchmarking."
 readme = "README.md"
 license = { text = "Apache-2.0" }
 requires-python = ">=3.11"
+dependencies = ["numpy>=1.24"]
 authors = [
-    { name = "Grunchie Labs", email = "contact@grunchielabs.example.invalid" },
+    { name = "Grunchie Labs" },
 ]
 keywords = [
     "pbit", "probabilistic computing", "stochastic optimization",
@@ -32,11 +33,12 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://grunchielabs.example.invalid/pbit"
-Documentation = "https://grunchielabs.example.invalid/pbit/docs"
-Source = "https://github.com/grunchielabs/pbit"
-"Repository" = "https://github.com/grunchielabs/pbit"
-"Bug Tracker" = "https://github.com/grunchielabs/pbit/issues"
+Homepage = "https://github.com/Grunchie-Labs/Poise-bit"
+Documentation = "https://github.com/Grunchie-Labs/Poise-bit/blob/main/docs/index.md"
+Source = "https://github.com/Grunchie-Labs/Poise-bit"
+"Repository" = "https://github.com/Grunchie-Labs/Poise-bit"
+"Bug Tracker" = "https://github.com/Grunchie-Labs/Poise-bit/issues"
+Changelog = "https://github.com/Grunchie-Labs/Poise-bit/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 bench = ["matplotlib>=3.6", "pandas>=2.0", "tqdm>=4.66"]
